@@ -26,6 +26,8 @@ A full-stack application for extracting text from handwritten forms using AI-pow
    
    # ocr-service/.env
    OPENAI_API_KEY=your-api-key-here
+
+   HF_TOKEN=hf-token
    ```
 
 2. **Start the Application**
